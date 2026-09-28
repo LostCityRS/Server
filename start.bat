@@ -12,5 +12,11 @@ if errorlevel 1 (
     exit /b
 )
 
+for /f "tokens=2 delims=v." %%i in ('node -v') do set "node_major=%%i"
+if %node_major% lss 24 (
+    echo Node.js 24 or newer is required. Detected %node_major%
+    exit /b 1
+)
+
 npm install
 node start.js
