@@ -2,3 +2,5 @@ node_modules/
 .DS_Store
 
 server.json
+versions/
+backups/

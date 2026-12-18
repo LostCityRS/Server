@@ -13,5 +13,5 @@ USER node
 
 RUN npm install
 
-EXPOSE 8888/tcp
+EXPOSE 8888/tcp 8898/tcp 43594/tcp
 ENTRYPOINT ["/opt/server/start.sh"]
